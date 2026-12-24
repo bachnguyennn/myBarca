@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T08:29:50.486704+00:00",
+  "title": "Design System: myBarca",
+  "extensions": {
+    "colorMeta": {
+      "gold": {
+        "role": "primary",
+        "displayName": "Action gold",
+        "tonalRamp": [
+          "oklch(15% 0.0350 88.0)",
+          "oklch(26% 0.0630 88.0)",
+          "oklch(38% 0.0980 88.0)",
+          "oklch(49% 0.1260 88.0)",
+          "oklch(61% 0.1400 88.0)",
+          "oklch(72% 0.1190 88.0)",
+          "oklch(84% 0.0728 88.0)",
+          "oklch(95% 0.0210 88.0)"
+        ]
+      },
+      "barca": {
+        "role": "secondary",
+        "displayName": "Barça blue",
+        "tonalRamp": [
+          "oklch(15% 0.0350 262.5)",
+          "oklch(26% 0.0630 262.5)",
+          "oklch(38% 0.0980 262.5)",
+          "oklch(49% 0.1260 262.5)",
+          "oklch(61% 0.1400 262.5)",
+          "oklch(72% 0.1190 262.5)",
+          "oklch(84% 0.0728 262.5)",
+          "oklch(95% 0.0210 262.5)"
+        ]
+      },
+      "garnet": {
+        "role": "secondary",
+        "displayName": "Replay garnet",
+        "tonalRamp": [
+          "oklch(15% 0.0350 16.8)",
+          "oklch(26% 0.0630 16.8)",
+          "oklch(38% 0.0980 16.8)",
+          "oklch(49% 0.1260 16.8)",
+          "oklch(61% 0.1400 16.8)",
+          "oklch(72% 0.1190 16.8)",
+          "oklch(84% 0.0728 16.8)",
+          "oklch(95% 0.0210 16.8)"
+        ]
+      },
+      "combined": {
+        "role": "tertiary",
+        "displayName": "Combined rose",
+        "tonalRamp": [
+          "oklch(15% 0.0350 14.5)",
+          "oklch(26% 0.0630 14.5)",
+          "oklch(38% 0.0980 14.5)",
+          "oklch(49% 0.1260 14.5)",
+          "oklch(61% 0.1400 14.5)",
+          "oklch(72% 0.1190 14.5)",
+          "oklch(84% 0.0728 14.5)",
+          "oklch(95% 0.0210 14.5)"
+        ]
+      },
+      "midnight": {
+        "role": "neutral",
+        "displayName": "Midnight",
+        "tonalRamp": [
+          "oklch(15% 0.0142 263.9)",
+          "oklch(26% 0.0255 263.9)",
+          "oklch(38% 0.0397 263.9)",
+          "oklch(49% 0.0511 263.9)",
+          "oklch(61% 0.0568 263.9)",
+          "oklch(72% 0.0482 263.9)",
+          "oklch(84% 0.0295 263.9)",
+          "oklch(95% 0.0085 263.9)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Dialog navy",
+        "tonalRamp": [
+          "oklch(15% 0.0163 265.5)",
+          "oklch(26% 0.0293 265.5)",
+          "oklch(38% 0.0456 265.5)",
+          "oklch(49% 0.0587 265.5)",
+          "oklch(61% 0.0652 265.5)",
+          "oklch(72% 0.0554 265.5)",
+          "oklch(84% 0.0339 265.5)",
+          "oklch(95% 0.0098 265.5)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Divider blue",
+        "tonalRamp": [
+          "oklch(15% 0.0153 265.5)",
+          "oklch(26% 0.0276 265.5)",
+          "oklch(38% 0.0429 265.5)",
+          "oklch(49% 0.0552 265.5)",
+          "oklch(61% 0.0613 265.5)",
+          "oklch(72% 0.0521 265.5)",
+          "oklch(84% 0.0319 265.5)",
+          "oklch(95% 0.0092 265.5)"
+        ]
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Chalk",
+        "tonalRamp": [
+          "oklch(15% 0.0023 279.7)",
+          "oklch(26% 0.0042 279.7)",
+          "oklch(38% 0.0065 279.7)",
+          "oklch(49% 0.0084 279.7)",
+          "oklch(61% 0.0094 279.7)",
+          "oklch(72% 0.0079 279.7)",
+          "oklch(84% 0.0049 279.7)",
+          "oklch(95% 0.0014 279.7)"
+        ]
+      },
+      "madrid": {
+        "role": "neutral",
+        "displayName": "Madrid white",
+        "tonalRamp": [
+          "oklch(15% 0.0000 33.7)",
+          "oklch(26% 0.0000 33.7)",
+          "oklch(38% 0.0000 33.7)",
+          "oklch(49% 0.0000 33.7)",
+          "oklch(61% 0.0000 33.7)",
+          "oklch(72% 0.0000 33.7)",
+          "oklch(84% 0.0000 33.7)",
+          "oklch(95% 0.0000 33.7)"
+        ]
+      },
+      "play": {
+        "role": "neutral",
+        "displayName": "Play white",
+        "tonalRamp": [
+          "oklch(15% 0.0014 275.0)",
+          "oklch(26% 0.0024 275.0)",
+          "oklch(38% 0.0038 275.0)",
+          "oklch(49% 0.0049 275.0)",
+          "oklch(61% 0.0054 275.0)",
+          "oklch(72% 0.0046 275.0)",
+          "oklch(84% 0.0028 275.0)",
+          "oklch(95% 0.0008 275.0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Button ink",
+        "tonalRamp": [
+          "oklch(15% 0.0145 264.6)",
+          "oklch(26% 0.0261 264.6)",
+          "oklch(38% 0.0406 264.6)",
+          "oklch(49% 0.0522 264.6)",
+          "oklch(61% 0.0580 264.6)",
+          "oklch(72% 0.0493 264.6)",
+          "oklch(84% 0.0302 264.6)",
+          "oklch(95% 0.0087 264.6)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Match clock"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Selected player"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Controls and inspection rows"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Current action"
+      }
+    },
+    "shadows": [
+      {
+        "name": "headline",
+        "value": "0 2px 10px #000921",
+        "purpose": "Text shadow above the pitch."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "960px"
+      },
+      {
+        "name": "phone",
+        "value": "730px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Play",
+      "kind": "button",
+      "refersTo": "play",
+      "description": "Start action playback.",
+      "html": "<button class=\"ds-play\" aria-label=\"Play actions\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M5 3l15 9-15 9Z\"/></svg></button>",
+      "css": ".ds-play{border:0;cursor:pointer;color:#f7f8ff;background:none;padding:6px;font:500 20px \"Barlow Condensed\",sans-serif;display:grid;place-items:center;border-radius:50%;width:48px;height:48px;background:#fafbff;color:#030b26}.ds-play:hover{background:var(--gold,#ffcb36);color:black}.ds-play:focus-visible{outline:2px solid var(--gold,#ffcb36);outline-offset:2px}"
+    },
+    {
+      "name": "Match navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Open a match panel.",
+      "html": "<nav style=\"background:#020923;display:flex;gap:1.7vw\"><button class=\"ds-navigation\">Matches</button><button class=\"ds-navigation\">Players</button><button class=\"ds-navigation\">Archive</button><button class=\"ds-navigation\">Data</button></nav>",
+      "css": ".ds-navigation{border:0;cursor:pointer;color:#f7f8ff;background:none;padding:6px;font:500 20px \"Barlow Condensed\",sans-serif;font-size:clamp(17px,1.55vw,25px)}.ds-navigation:hover{color:var(--gold,#ffcb36)}.ds-navigation:focus-visible{outline:2px solid var(--gold,#ffcb36);outline-offset:2px}"
+    },
+    {
+      "name": "Replay",
+      "kind": "chip",
+      "refersTo": "replay",
+      "description": "Identify historical playback.",
+      "html": "<em class=\"ds-replay\">Replay</em>",
+      "css": ".ds-replay{display:inline-block;transform:skew(-9deg);background:#b70037;color:#f7f8ff;text-transform:uppercase;padding:3px 12px;font:italic 700 20px \"Barlow Condensed\",sans-serif}"
+    },
+    {
+      "name": "Zone filter",
+      "kind": "button",
+      "refersTo": "filter",
+      "description": "Inspect visible counts.",
+      "html": "<button class=\"ds-filter\">Inspect zones</button>",
+      "css": ".ds-filter{border:0;cursor:pointer;color:#f7f8ff;background:none;padding:6px;font:500 20px \"Barlow Condensed\",sans-serif;font-size:18px;background:#06102be6;padding:5px 9px;border:1px solid var(--line,#354466);border-radius:4px}.ds-filter:hover{color:var(--gold,#ffcb36)}.ds-filter:focus-visible{outline:2px solid var(--gold,#ffcb36);outline-offset:2px}"
+    },
+    {
+      "name": "Action scrubber",
+      "kind": "input",
+      "refersTo": "scrubber",
+      "description": "Seek through recorded events.",
+      "html": "<input type=\"range\" class=\"ds-scrubber\" aria-label=\"Action\">",
+      "css": ".ds-scrubber{width:15vw;height:4px;accent-color:var(--gold,#ffcb36)}.ds-scrubber:focus-visible{outline:2px solid var(--gold,#ffcb36);outline-offset:2px}"
+    },
+    {
+      "name": "Zone counts",
+      "kind": "custom",
+      "refersTo": "dialog",
+      "description": "Explain camera coverage.",
+      "html": "<article class=\"ds-dialog\"><h2>Zone counts</h2><p>Hatching marks areas outside the camera. Partial zones show only the players seen.</p></article>",
+      "css": ".ds-dialog{background:#091535;color:white;border:1px solid #3a517e;border-radius:8px;padding:0 24px 28px;max-width:min(500px,94vw);font:500 20px \"Barlow Condensed\",sans-serif}.ds-dialog h2{margin:16px 0}.ds-dialog p{color:#cfdaef;line-height:1.4}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Pass to finish",
+    "overview": "The replay feels like a midnight football broadcast. The match clock, player and score frame a single angled pitch. Follow the pass into the box, then pick the shot out of the sequence by its gold ring.\n\nThe [Pass to finish](docs/design/sequence.png) reference sets the camera and mood. Observed zone counts determine spike heights, even when the resulting silhouette differs from the illustration.",
+    "keyCharacteristics": [
+      "A continuous navy field with fine white markings",
+      "Condensed names and prominent clock digits",
+      "Gold for the action in focus"
+    ],
+    "rules": [
+      {
+        "name": "The Team Color Rule",
+        "body": "Keep team colors stable when the selected action changes. Trace the action in gold.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep the replay label visible alongside the score.",
+      "Do show team counts, coverage and the selected moment together."
+    ],
+    "donts": [
+      "Don't treat an unseen zone as empty.",
+      "Don't move spikes to match the illustration or connect gaps in tracking."
+    ]
+  }
+}
